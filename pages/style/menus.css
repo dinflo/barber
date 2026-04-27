@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.menu{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.993), 0 6px 20px 0 rgba(0, 0, 0, 0.856);
+}
+
+.usurios{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+

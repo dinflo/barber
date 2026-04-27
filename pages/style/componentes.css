@@ -1,0 +1,251 @@
+
+/*    LOGIN    */
+.container-login{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background-color: #000000;
+}
+.form-usu{
+    display: flex;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    flex-direction: column;
+    padding: 20px;
+    border-radius:  15px;
+    border: #FFD700 1px solid ;
+    color: #FFD700;
+    gap: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+}
+
+.form-usu input{
+    background-color: transparent;
+    border: none;
+    border: #FFD700 0.5px solid ;
+    color: #FFD700;
+    height: 30px;
+    width: 20rem;
+    border-radius: 20px;
+    padding: 5px ;
+    text-align: center;
+    transition: all ease-in-out 0.2s;
+    font-family: "Poppins", sans-serif;
+    
+}
+.form-usu input:focus{
+    outline: none;
+}
+
+.form-usu h4{
+    color: #FFD700;
+    text-align: center;
+}
+.btn:hover{
+    background-color: #FFD700;
+    color: #000000;
+}
+
+/*  REGISTRARSE  */
+.container-register{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background-color: #000000;
+}
+
+.form-newUsu{
+    display: flex;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    flex-direction: column;
+    padding: 20px;
+    border-radius:  15px;
+    border: #FFD700 1px solid ;
+    color: #FFD700;
+    gap: 5px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.boton-dorado{
+    background-color: transparent;
+    color: #FFD700;
+    border: #FFD700 2px solid ;
+    border-radius: 20px;
+    padding: 5px;
+    transition: ease-in-out 0.3s;
+}
+.form-newUsu input{
+    background-color: transparent;
+    border: none;
+    border: #FFD700 0.5px solid ;
+    color: #FFD700;
+    height: 30px;
+    width: 20rem;
+    border-radius: 20px;
+    padding: 5px ;
+    text-align: center;
+    transition: all ease-in-out 0.2s;
+    
+}
+
+.form-newUsu input:focus{
+    outline: none;
+}
+
+.form-newUsu h4{
+    color: #FFD700;
+    text-align: center;
+}
+.boton-dorado:hover{
+    background-color: #FFD700;
+    color: #000000;
+}
+
+
+/*SLIDER DE BARBEROS*/
+.sliders{
+    margin: 0;
+    width: 95vw;
+    height: 25px;
+    margin-top: 5%;
+    padding: 5px;
+    overflow: hidden; /* Para ocultar el exceso de gradient si se usa */
+    background-color: #FFCC00; /* Color amarillo o rojo */
+    background-image: repeating-linear-gradient(
+        -45deg, /* Ángulo de las líneas */
+        #000 0,
+        #000 9px, /* Espesor de las líneas */
+        #FFCC00 0px, /* Color del fondo entre las líneas */
+        #FFCC00 20px /* Ancho de los segmentos del fondo */
+        );
+    }   
+    
+    .sliders .slide-track {
+        background-color: #00000041;
+        display: flex;
+        animation: scroll 40s infinite;
+        -webkit-animation: scroll 40s linear infinite ;
+        width: calc(200px *10);
+    }
+    
+    .sliders .slide{
+        width: 200px;
+    }
+    .sliders .slide p{
+        width: 100%;
+        color: #fff;
+    }
+    @keyframes scroll{
+        0%{
+            transform: translateX(0);
+            -webkit-transform: translateX(0);
+        }100%{
+            transform: translateX(calc(-200px*5));
+            -webkit-transform: translateX(calc(-200px*5));
+        }
+    }
+/*SECCION DE BARBEROS*/
+
+.seccion-barberos{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    padding: 15px;
+    background-color: transparent;
+}
+.container-barberos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    background-color: #000000;
+    overflow-x: hidden;
+}
+
+
+
+.conteiner-barbero{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background: linear-gradient(to top, rgb(0, 0, 0) 0%, rgba(87, 199, 133, 1) 50%, rgba(255, 230, 10, 0.801) 100%);
+    /* background-color: rgb(20, 231, 30); */
+    border-radius: 10px;
+    padding: 5px;
+    height: 400px;
+    width: 250px;
+}
+
+.img-barbero{
+    display: flex;
+    justify-content: center;
+    height: 300px;
+    width: 100%;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.img-barbero .img{
+    height: 100%;
+    width: 100%;
+}
+
+.info-barbero{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    /*background-color: rgb(11, 20, 198);*/
+    padding: 2px;
+}
+
+.info-barbero label{
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+/*Iconos de redes sociales*/
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: auto;
+    font-size: 30px; /* tamaño de los iconos */
+}
+.social-icons a {
+    color: #FFCC00; /* color inicial */
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: #ffffff; /* color al pasar el mouse */
+}
+
+/*  SECCION PERFIL  */
+.container-perfil{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+
